@@ -1,7 +1,7 @@
 {
   "name": "Saha Satış Asistanı",
   "short_name": "Saha Satış",
-  "description": "LiuGong ekskavatörleri için saha satış aracı",
+  "description": "LiuGong ekskavatör ve yükleyicileri için saha satış aracı",
   "lang": "tr",
   "start_url": "./",
   "scope": "./",
